@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESHVIK Business Hub — Start, Grow & Scale Your Business | Members Only</title>
+  <meta name="description" content="ESHVIK Business Hub — Government registration free (govt charges only), business development, digital marketing, franchise setup across India & 7+ global locations. Members only.">
+  <meta name="keywords" content="business registration India free, ESHVIK business, franchise India, business development India, government certificate India, GST registration India, startup India">
+  <meta name="author" content="Eshvik Mehra">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://business.eshvik.in/">
+  <meta property="og:title" content="ESHVIK Business Hub — Build Your Empire. Members Only.">
+  <meta property="og:description" content="Government registration. Business development. Franchise. National & Global growth. ESHVIK Membership required.">
+  <meta property="og:url" content="https://business.eshvik.in/">
+  <meta property="og:image" content="https://eshvik.in/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ESHVIK_IN">
+  <link rel="icon" href="https://eshvik.in/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Raleway:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{
+  --bk:#000;--bk2:#040404;--bk3:#080808;--bk4:#0f0f0f;--bk5:#1a1a1a;
+  --wh:#fff;--wh2:#efefef;--wh3:#bbb;--wh4:#666;--wh5:#272727;
+  --line:rgba(255,255,255,0.07);--line2:rgba(255,255,255,0.14);
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bk);font-family:'Raleway',sans-serif;color:var(--wh);overflow-x:hidden;}
+a{text-decoration:none;color:inherit;}
+
+body::before{content:'';position:fixed;inset:0;z-index:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;opacity:0.5;}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:200;padding:20px 48px;display:flex;align-items:center;justify-content:space-between;transition:all 0.4s;}
+.nav.scrolled{background:rgba(0,0,0,0.96);backdrop-filter:blur(24px);border-bottom:1px solid var(--line);padding:14px 48px;}
+.nav-logo{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;letter-spacing:5px;text-transform:uppercase;}
+.nav-logo small{display:block;font-family:'Raleway',sans-serif;font-size:0.46rem;letter-spacing:4px;color:var(--wh5);font-weight:400;margin-top:2px;}
+.nav-links{display:flex;align-items:center;gap:0;list-style:none;}
+.nav-links a{font-size:0.62rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--wh4);padding:8px 12px;transition:color 0.3s;}
+.nav-links a:hover{color:var(--wh);}
+.nav-home{display:flex;align-items:center;gap:8px;font-size:0.62rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:10px 20px;border:1px solid rgba(255,255,255,0.2);color:var(--wh);transition:all 0.3s;}
+.nav-home:hover{background:var(--wh);color:var(--bk);}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:130px 28px 80px;position:relative;z-index:10;overflow:hidden;}
+.hero-grid{position:absolute;inset:0;z-index:0;background-image:linear-gradient(rgba(255,255,255,0.022) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.022) 1px,transparent 1px);background-size:80px 80px;animation:gm 50s linear infinite;}
+@keyframes gm{0%{background-position:0 0;}100%{background-position:80px 80px;}}
+
+.eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:0.6rem;font-weight:700;letter-spacing:5px;text-transform:uppercase;color:var(--wh5);margin-bottom:36px;position:relative;z-index:1;animation:fd 1s ease both;}
+.eyebrow::before,.eyebrow::after{content:'';width:32px;height:1px;background:var(--wh5);}
+
+.excl-badge{display:inline-flex;align-items:center;gap:10px;padding:11px 24px;border:1px solid rgba(255,255,255,0.2);background:rgba(255,255,255,0.04);font-size:0.6rem;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--wh3);margin-bottom:32px;position:relative;z-index:1;animation:fd 1s 0.05s ease both;}
+
+.hero-title{position:relative;z-index:1;animation:fd 1s 0.12s ease both;}
+.hero-title h1{font-family:'Playfair Display',serif;font-size:clamp(3rem,10vw,9.5rem);font-weight:900;letter-spacing:-0.025em;line-height:0.88;text-shadow:2px 2px 0 #252525,4px 4px 0 #181818,6px 6px 0 #0e0e0e,8px 8px 24px rgba(0,0,0,0.9);}
+.hero-title h1 em{display:block;font-style:italic;font-weight:400;font-size:0.27em;letter-spacing:0.35em;color:var(--wh4);text-shadow:none;margin-top:20px;}
+.vl{width:1px;height:52px;background:linear-gradient(to bottom,transparent,rgba(255,255,255,0.22),transparent);margin:40px auto;position:relative;z-index:1;animation:fu 1s 0.3s ease both;}
+.hero-sub{font-size:0.75rem;font-weight:300;letter-spacing:4px;text-transform:uppercase;color:var(--wh4);max-width:580px;margin:0 auto 48px;line-height:2.3;position:relative;z-index:1;animation:fu 1s 0.4s ease both;}
+
+/* KEY FACTS STRIP */
+.kfs{display:flex;flex-wrap:wrap;gap:1px;background:rgba(255,255,255,0.05);border:1px solid var(--line);margin-bottom:44px;position:relative;z-index:1;animation:fu 1s 0.5s ease both;}
+.kf{flex:1;min-width:120px;padding:16px 20px;background:rgba(0,0,0,0.5);text-align:center;transition:background 0.3s;}
+.kf:hover{background:rgba(255,255,255,0.04);}
+.kf-val{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;display:block;}
+.kf-lbl{font-size:0.5rem;letter-spacing:2.5px;text-transform:uppercase;color:var(--wh5);margin-top:3px;display:block;}
+
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;position:relative;z-index:1;animation:fu 1s 0.6s ease both;}
+.btn-w{display:inline-flex;align-items:center;gap:10px;padding:15px 38px;background:var(--wh);color:var(--bk);font-size:0.68rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;transition:all 0.3s;}
+.btn-w:hover{background:transparent;color:var(--wh);outline:1px solid var(--wh);}
+.btn-b{display:inline-flex;align-items:center;gap:10px;padding:15px 32px;border:1px solid var(--bk5);color:var(--wh3);font-size:0.68rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;transition:all 0.3s;}
+.btn-b:hover{border-color:var(--wh);color:var(--wh);}
+
+.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;font-size:0.52rem;letter-spacing:3px;text-transform:uppercase;color:var(--wh5);z-index:1;animation:fu 1s 1.2s ease both;}
+.scroll-hint i{animation:bob 2s ease-in-out infinite;}
+@keyframes bob{0%,100%{transform:translateY(0);}50%{transform:translateY(5px);}}
+
+/* CONFIDENTIAL BANNER */
+.conf-banner{
+  background:var(--wh);color:var(--bk);
+  padding:52px 48px;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  position:relative;z-index:10;overflow:hidden;
+}
+.conf-banner::before{content:'EXCLUSIVE';position:absolute;right:-10px;top:50%;transform:translateY(-50%);font-family:'Playfair Display',serif;font-size:9rem;font-weight:900;color:rgba(0,0,0,0.04);pointer-events:none;white-space:nowrap;}
+.cb-left{max-width:580px;}
+.cb-left h2{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;margin-bottom:12px;}
+.cb-left p{font-size:0.82rem;color:#444;line-height:1.8;font-weight:300;}
+.cb-right{text-align:right;}
+.cb-lock{display:inline-flex;align-items:center;gap:8px;font-size:0.58rem;font-weight:800;letter-spacing:3px;text-transform:uppercase;padding:10px 20px;border:1px solid #000;color:#000;margin-bottom:14px;}
+.cb-sub{font-size:0.65rem;color:#666;letter-spacing:1px;}
+
+/* SECTIONS */
+.sec{padding:110px 48px;position:relative;z-index:10;}
+.sec-sm{padding:70px 48px;position:relative;z-index:10;}
+.sh{margin-bottom:60px;}
+.sh.c{text-align:center;}
+.stag{display:inline-flex;align-items:center;gap:10px;font-size:0.56rem;letter-spacing:4px;text-transform:uppercase;color:var(--wh5);margin-bottom:16px;}
+.stag::before{content:'';width:18px;height:1px;background:var(--wh5);}
+.sh.c .stag{justify-content:center;}.sh.c .stag::before{display:none;}
+.sh2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,3.4rem);font-weight:700;letter-spacing:-0.02em;line-height:1.1;}
+.sh2 em{font-style:italic;color:var(--wh3);}
+
+/* GOVT REGISTRATION */
+.reg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);}
+.rg{background:var(--bk);padding:40px 32px;transition:background 0.4s;position:relative;overflow:hidden;}
+.rg::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:var(--wh);transform:scaleX(0);transform-origin:left;transition:transform 0.5s cubic-bezier(0.23,1,0.32,1);}
+.rg:hover::before{transform:scaleX(1);}
+.rg:hover{background:rgba(255,255,255,0.025);}
+.rg-ico{font-size:1.6rem;color:var(--wh3);margin-bottom:16px;display:block;transition:all 0.3s;}
+.rg:hover .rg-ico{color:var(--wh);}
+.rg h4{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;margin-bottom:8px;}
+.rg p{font-size:0.76rem;color:var(--wh4);line-height:1.7;font-weight:300;margin-bottom:14px;}
+.rg-fee{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+.rg-eshvik{font-size:0.58rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;padding:4px 10px;border:1px solid rgba(255,255,255,0.2);color:var(--wh3);}
+.rg-govt{font-size:0.58rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--wh5);}
+
+/* SERVICES GRID */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);}
+.svc{background:var(--bk);padding:44px 34px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:background 0.4s;}
+.svc::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:var(--wh);transform:scaleX(0);transform-origin:left;transition:transform 0.5s cubic-bezier(0.23,1,0.32,1);}
+.svc:hover::before{transform:scaleX(1);}
+.svc:hover{background:rgba(255,255,255,0.03);}
+.svc-ico{font-size:1.7rem;color:var(--wh3);margin-bottom:16px;display:block;transition:all 0.4s;}
+.svc:hover .svc-ico{color:var(--wh);transform:scale(1.1);}
+.svc h3{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;margin-bottom:10px;}
+.svc p{font-size:0.78rem;color:var(--wh4);line-height:1.8;font-weight:300;flex:1;margin-bottom:18px;}
+.svc-tags{display:flex;flex-wrap:wrap;gap:5px;}
+.stag2{font-size:0.5rem;letter-spacing:1.5px;text-transform:uppercase;padding:3px 8px;border:1px solid var(--bk5);color:var(--wh5);}
+
+/* MONTHLY PLANS */
+.plans-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);}
+.plan{background:var(--bk);padding:44px 34px;position:relative;overflow:hidden;transition:background 0.4s;display:flex;flex-direction:column;}
+.plan::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:var(--wh);transform:scaleX(0);transform-origin:left;transition:transform 0.5s;}
+.plan:hover::before{transform:scaleX(1);}
+.plan:hover{background:rgba(255,255,255,0.03);}
+.plan.hi{background:var(--wh);color:var(--bk);}
+.plan.hi::before{background:var(--bk);}
+.plan.hi:hover{background:var(--wh2);}
+.plan-badge{font-size:0.5rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;padding:4px 12px;margin-bottom:18px;align-self:flex-start;}
+.plan:not(.hi) .plan-badge{border:1px solid var(--wh5);color:var(--wh5);}
+.plan.hi .plan-badge{background:var(--bk);color:var(--wh);}
+.plan-name{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;margin-bottom:6px;}
+.plan-tag{font-size:0.68rem;color:var(--wh4);margin-bottom:22px;font-weight:300;letter-spacing:1px;}
+.plan.hi .plan-tag{color:#555;}
+.plan-price{margin-bottom:22px;}
+.plan-price .lbl{font-size:0.6rem;letter-spacing:2.5px;text-transform:uppercase;color:var(--wh4);display:block;margin-bottom:6px;}
+.plan.hi .plan-price .lbl{color:#666;}
+.plan-price .amt{font-family:'Playfair Display',serif;font-size:2.8rem;font-weight:900;line-height:1;}
+.plan-price .mo{font-size:0.6rem;letter-spacing:2px;color:var(--wh4);display:block;margin-top:3px;}
+.plan.hi .plan-price .mo{color:#666;}
+.plan-div{height:1px;background:var(--line);margin-bottom:20px;}
+.plan.hi .plan-div{background:rgba(0,0,0,0.1);}
+.plan-feats{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px;flex:1;}
+.plan-feats li{display:flex;align-items:flex-start;gap:9px;font-size:0.78rem;color:var(--wh4);line-height:1.5;font-weight:300;}
+.plan.hi .plan-feats li{color:#444;}
+.plan-feats li i{font-size:0.65rem;margin-top:3px;flex-shrink:0;}
+.plan:not(.hi) .plan-feats li i{color:var(--wh3);}
+.plan.hi .plan-feats li i{color:var(--bk);}
+.plan-feats li.hl{color:var(--wh);font-weight:500;}
+.plan.hi .plan-feats li.hl{color:var(--bk);font-weight:600;}
+.plan-btn{display:flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;font-size:0.65rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;transition:all 0.3s;border:none;cursor:pointer;text-decoration:none;}
+.plan:not(.hi) .plan-btn{background:transparent;border:1px solid var(--wh5);color:var(--wh4);}
+.plan:not(.hi) .plan-btn:hover{border-color:var(--wh);color:var(--wh);}
+.plan.hi .plan-btn{background:var(--bk);color:var(--wh);}
+.plan.hi .plan-btn:hover{background:#111;}
+
+/* GLOBAL + FRANCHISE */
+.global-section{background:var(--wh);color:var(--bk);padding:100px 48px;position:relative;overflow:hidden;z-index:10;}
+.global-section::before{content:'GLOBAL';position:absolute;right:-10px;top:50%;transform:translateY(-50%);font-family:'Playfair Display',serif;font-size:14rem;font-weight:900;color:rgba(0,0,0,0.04);pointer-events:none;white-space:nowrap;}
+.gs-tag{display:inline-flex;align-items:center;gap:10px;font-size:0.56rem;letter-spacing:4px;text-transform:uppercase;color:#888;margin-bottom:16px;}
+.gs-tag::before{content:'';width:18px;height:1px;background:#888;}
+.gs-h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,3.4rem);font-weight:700;letter-spacing:-0.02em;line-height:1.1;margin-bottom:52px;color:var(--bk);}
+.gs-h2 em{font-style:italic;color:#888;}
+
+.india-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1px;background:rgba(0,0,0,0.08);border:1px solid rgba(0,0,0,0.08);margin-bottom:1px;}
+.india-item{background:#fff;padding:22px 18px;text-align:center;transition:background 0.3s;display:flex;flex-direction:column;align-items:center;gap:8px;}
+.india-item:hover{background:#f5f5f5;}
+.ii-ico{font-size:1.8rem;}
+.ii-name{font-family:'Playfair Display',serif;font-size:0.92rem;font-weight:700;color:var(--bk);}
+.ii-type{font-size:0.52rem;letter-spacing:1.5px;text-transform:uppercase;color:#888;}
+
+.global-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1px;background:rgba(0,0,0,0.08);border:1px solid rgba(0,0,0,0.08);}
+.gl-item{background:#fff;padding:24px 20px;text-align:center;transition:background 0.3s;display:flex;flex-direction:column;align-items:center;gap:10px;}
+.gl-item:hover{background:#f5f5f5;}
+.gl-flag{font-size:2.2rem;}
+.gl-name{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--bk);}
+.gl-desc{font-size:0.6rem;letter-spacing:1.5px;text-transform:uppercase;color:#888;}
+.gl-badge{font-size:0.5rem;letter-spacing:1px;text-transform:uppercase;padding:3px 8px;border:1px solid #ddd;color:#888;}
+
+/* TIERS */
+.tier-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);}
+.tier{background:var(--bk);padding:44px 32px;transition:background 0.3s;position:relative;overflow:hidden;}
+.tier::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:var(--wh);transform:scaleX(0);transition:transform 0.5s;}
+.tier:hover::after{transform:scaleX(1);}
+.tier:hover{background:rgba(255,255,255,0.025);}
+.tier-n{font-family:'Playfair Display',serif;font-size:3rem;font-weight:900;color:rgba(255,255,255,0.05);line-height:1;margin-bottom:14px;display:block;}
+.tier-badge{font-size:0.52rem;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;padding:4px 10px;border:1px solid rgba(255,255,255,0.15);color:var(--wh4);margin-bottom:14px;display:inline-block;}
+.tier h4{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;margin-bottom:10px;}
+.tier p{font-size:0.76rem;color:var(--wh4);line-height:1.7;font-weight:300;}
+.tier-feats{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:16px;}
+.tier-feats li{font-size:0.72rem;color:var(--wh5);display:flex;align-items:flex-start;gap:8px;font-weight:300;}
+.tier-feats li i{color:var(--wh4);font-size:0.6rem;margin-top:3px;flex-shrink:0;}
+
+/* PROCESS STEPS */
+.process{display:flex;flex-direction:column;gap:1px;background:var(--line);border:1px solid var(--line);}
+.pstep{background:var(--bk);padding:36px 44px;display:flex;align-items:flex-start;gap:36px;transition:background 0.3s;position:relative;}
+.pstep::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--wh);transform:scaleY(0);transition:transform 0.4s;}
+.pstep:hover::before{transform:scaleY(1);}
+.pstep:hover{background:rgba(255,255,255,0.02);}
+.ps-n{font-family:'Playfair Display',serif;font-size:2.8rem;font-weight:900;color:rgba(255,255,255,0.06);line-height:1;flex-shrink:0;width:56px;}
+.ps-content h4{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;margin-bottom:7px;}
+.ps-content p{font-size:0.78rem;color:var(--wh4);line-height:1.7;font-weight:300;}
+.ps-tag{font-size:0.5rem;letter-spacing:2px;text-transform:uppercase;padding:3px 8px;border:1px solid rgba(255,255,255,0.15);color:var(--wh5);margin-top:8px;display:inline-block;}
+
+/* MEMBERSHIP GATE */
+.gate-section{background:var(--bk2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:80px 48px;position:relative;overflow:hidden;z-index:10;}
+.gate-section::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(255,255,255,0.02) 0%,transparent 70%);pointer-events:none;}
+.gate-inner{max-width:800px;margin:0 auto;text-align:center;}
+.gate-inner h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,3rem);font-weight:700;margin-bottom:16px;}
+.gate-inner h2 em{font-style:italic;color:var(--wh3);}
+.gate-inner p{font-size:0.82rem;color:var(--wh4);line-height:1.8;font-weight:300;margin-bottom:28px;}
+.gate-levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:36px 0;}
+.gl{background:var(--bk3);padding:24px 20px;text-align:center;transition:background 0.3s;}
+.gl:hover{background:rgba(255,255,255,0.03);}
+.gl-name{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;margin-bottom:4px;}
+.gl-price{font-size:0.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--wh5);margin-bottom:8px;}
+.gl-access{font-size:0.55rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--wh4);line-height:1.5;}
+.gl.top{background:var(--wh);color:var(--bk);}
+.gl.top .gl-price{color:#666;}
+.gl.top .gl-access{color:#555;}
+
+/* CTA */
+.cta-sec{padding:120px 48px;text-align:center;position:relative;z-index:10;overflow:hidden;}
+.cta-sec::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(255,255,255,0.025) 0%,transparent 70%);pointer-events:none;}
+.cta-sec h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,4.8rem);font-weight:900;letter-spacing:-0.025em;line-height:1.05;margin-bottom:20px;}
+.cta-sec h2 em{font-style:italic;color:var(--wh3);}
+.cta-sec p{font-size:0.78rem;color:var(--wh4);letter-spacing:3px;text-transform:uppercase;margin-bottom:44px;font-weight:300;}
+.cta-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
+
+/* FOOTER */
+.footer{background:var(--bk2);border-top:1px solid var(--line);position:relative;z-index:10;}
+.footer::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.12),transparent);}
+.ft{display:grid;grid-template-columns:2fr 1fr 1fr;gap:52px;padding:72px 48px 56px;border-bottom:1px solid var(--line);}
+.fb .logo{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700;letter-spacing:5px;display:block;margin-bottom:4px;}
+.fb .lsub{font-size:0.5rem;letter-spacing:4px;text-transform:uppercase;color:var(--wh5);display:block;margin-bottom:20px;}
+.fb p{font-size:0.78rem;color:var(--wh4);line-height:1.9;font-weight:300;margin-bottom:24px;max-width:320px;}
+.pwd{display:inline-flex;align-items:center;gap:8px;font-size:0.5rem;letter-spacing:3px;text-transform:uppercase;color:var(--wh5);padding:8px 14px;border:1px solid var(--line2);}
+.fcol h5{font-size:0.54rem;letter-spacing:4px;text-transform:uppercase;color:var(--wh5);margin-bottom:22px;padding-bottom:11px;border-bottom:1px solid var(--line);}
+.fl{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.fl a,.fl li{font-size:0.78rem;color:var(--wh4);font-weight:300;display:flex;align-items:center;gap:10px;transition:color 0.3s;padding:1px 0;}
+.fl a:hover{color:var(--wh);}
+.fl a i,.fl li i{font-size:0.68rem;color:var(--wh5);width:14px;}
+.fb2{padding:20px 48px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;}
+.fb2l{font-size:0.65rem;color:var(--wh5);letter-spacing:1.5px;}
+.fb2l a{color:var(--wh4);}
+.fb2r{display:flex;align-items:center;gap:16px;flex-wrap:wrap;}
+.fb2r a{font-size:0.62rem;color:var(--wh5);transition:color 0.2s;}
+.fb2r a:hover{color:var(--wh);}
+.fwa{position:fixed;bottom:28px;right:28px;z-index:999;width:52px;height:52px;background:var(--wh);color:var(--bk);display:flex;align-items:center;justify-content:center;font-size:1.3rem;box-shadow:0 6px 28px rgba(0,0,0,0.4);transition:all 0.3s;}
+.fwa:hover{background:#25D366;color:white;transform:translateY(-4px);}
+
+@keyframes fd{from{opacity:0;transform:translateY(-20px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fu{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+.rv{opacity:0;transform:translateY(36px);transition:opacity 0.9s cubic-bezier(0.23,1,0.32,1),transform 0.9s cubic-bezier(0.23,1,0.32,1);}
+.rv.in{opacity:1;transform:translateY(0);}
+
+@media(max-width:1000px){.ft{grid-template-columns:1fr 1fr;}}
+@media(max-width:768px){.nav{padding:16px 20px;}.nav.scrolled{padding:12px 20px;}.nav-links{display:none;}.sec,.sec-sm{padding:80px 20px;}.cta-sec{padding:90px 20px;}.ft{padding:56px 20px;grid-template-columns:1fr;}.fb2{padding:16px 20px;}.hero{padding:110px 20px 80px;}.conf-banner{padding:40px 24px;}.cb-right{text-align:left;}.global-section{padding:70px 20px;}.gate-section{padding:60px 20px;}.reg-grid,.svc-grid,.plans-grid,.tier-grid{grid-template-columns:1fr;}.pstep{flex-direction:column;gap:12px;}}
+@media(max-width:480px){.hero-btns,.cta-btns{flex-direction:column;align-items:center;}.fb2{flex-direction:column;text-align:center;}.india-grid,.global-grid{grid-template-columns:repeat(2,1fr);}.gate-levels{grid-template-columns:1fr 1fr;}.kfs{flex-direction:column;}}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav-logo">ESHVIK<small>Business Hub</small></div>
+  <ul class="nav-links">
+    <li><a href="#registration">Registration</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#plans">Monthly Plans</a></li>
+    <li><a href="#global">Global</a></li>
+    <li><a href="#access">Access</a></li>
+  </ul>
+  <a href="https://eshvik.in" class="nav-home"><i class="fas fa-arrow-left"></i> Home</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-grid"></div>
+  <div class="eyebrow">Build • Grow • Scale — Members Only</div>
+
+  <div class="excl-badge">
+    <i class="fas fa-lock"></i>
+    Not For Everyone — ESHVIK Membership Required
+    <i class="fas fa-crown"></i>
+  </div>
+
+  <div class="hero-title">
+    <h1>Business<br>Hub<em>Your Empire Starts Here.</em></h1>
+  </div>
+  <div class="vl"></div>
+  <p class="hero-sub">Government Registration &bull; Business Development<br>Digital Marketing &bull; National &amp; Global Growth</p>
+
+  <div class="kfs">
+    <div class="kf"><span class="kf-val">₹0</span><span class="kf-lbl">ESHVIK Fees</span></div>
+    <div class="kf"><span class="kf-val">Govt</span><span class="kf-lbl">Charges Only</span></div>
+    <div class="kf"><span class="kf-val">India+</span><span class="kf-lbl">Franchise Network</span></div>
+    <div class="kf"><span class="kf-val">7+</span><span class="kf-lbl">Global Locations</span></div>
+    <div class="kf"><span class="kf-val">24/7</span><span class="kf-lbl">Business Support</span></div>
+  </div>
+
+  <div class="hero-btns">
+    <a href="/membership.html" class="btn-w"><i class="fas fa-crown"></i> Activate Membership</a>
+    <a href="#registration" class="btn-b"><i class="fas fa-file-certificate"></i> Govt Registration</a>
+    <a href="https://wa.me/919116356157?text=Hi%20ESHVIK%20Business%2C%20I%20want%20to%20know%20more" target="_blank" class="btn-b"><i class="fab fa-whatsapp"></i> Enquire</a>
+  </div>
+  <div class="scroll-hint"><span>Build Your Empire</span><i class="fas fa-chevron-down"></i></div>
+</section>
+
+<!-- CONFIDENTIAL BANNER -->
+<div class="conf-banner rv">
+  <div class="cb-left">
+    <h2>🔐 Not For Everyone</h2>
+    <p>ESHVIK Business is a curated, exclusive ecosystem — not a public marketplace. Full business details, opportunity lists, wholesale access, property listings and partnership details are granted only after membership is activated. Business opportunities are provided according to your membership level — the higher the tier, the more access you receive.</p>
+    <p style="margin-top:10px;font-size:0.75rem;color:#777;">All information is confidential and shared privately with verified members only.</p>
+  </div>
+  <div class="cb-right">
+    <div class="cb-lock"><i class="fas fa-shield-alt"></i> Members Only Access</div>
+    <div class="cb-sub">Activate membership to unlock full details</div>
+    <br>
+    <a href="/membership.html" style="display:inline-flex;align-items:center;gap:9px;margin-top:16px;padding:13px 26px;background:var(--bk);color:var(--wh);font-size:0.65rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;"><i class="fas fa-crown"></i> Get Membership</a>
+  </div>
+</div>
+
+<!-- GOVERNMENT REGISTRATION -->
+<section class="sec" id="registration">
+  <div class="sh rv">
+    <div class="stag">ESHVIK Fees = ₹0</div>
+    <h2 class="sh2">Government <em>Registration</em></h2>
+    <p style="font-size:0.82rem;color:var(--wh4);margin-top:14px;font-weight:300;max-width:600px;">ESHVIK charges nothing for processing your government registrations. You pay only the official government fees. Our experts handle everything — paperwork, filing, follow-up and delivery.</p>
+  </div>
+  <div class="reg-grid rv">
+
+    <div class="rg">
+      <i class="fas fa-building rg-ico"></i>
+      <h4>GST Registration</h4>
+      <p>Goods and Services Tax registration for your business. Mandatory for turnover above threshold. Required for inter-state sales, e-commerce and B2B dealings.</p>
+      <div class="rg-fee">
+        <span class="rg-eshvik">ESHVIK: ₹0</span>
+        <span class="rg-govt">Govt: Free</span>
+      </div>
+    </div>
+
+    <div class="rg">
+      <i class="fas fa-certificate rg-ico"></i>
+      <h4>Udyam / MSME Certificate</h4>
+      <p>Official MSME registration giving you access to government schemes, priority lending, subsidies and tender preferences. Essential for small and medium businesses.</p>
+      <div class="rg-fee">
+        <span class="rg-eshvik">ESHVIK: ₹0</span>
+        <span class="rg-govt">Govt: Free</span>
+      </div>
+    </div>
+
+    <div class="rg">
+      <i class="fas fa-registered rg-ico"></i>
+      <h4>Private Limited Company</h4>
+      <p>Pvt Ltd incorporation with MCA — professional credibility, limited liability, easier fundraising and investor-ready structure. Complete incorporation with PAN, TAN and CIN.</p>
+      <div class="rg-fee">
+        <span class="rg-eshvik">ESHVIK: ₹0</span>
+        <span class="rg-govt">Govt: Actual charges</span>
+      </div>
+    </div>
+
+    <div class="rg">
+      <i class="fas fa-handshake rg-ico"></i>
+      <h4>Partnership Firm / LLP</h4>
+      <p>Limited Liability Partnership or traditional partnership firm registration. Flexible structure for multiple business partners. Complete deed drafting and registration.</p>
+      <div class="rg-fee">
+        <span class="rg-eshvik">ESHVIK: ₹0</span>
+        <span class="rg-govt">Govt: Actual charges</span>
+      </div>
+    </div>
+
+    <div class="rg">
+      <i class="fas fa-trademark rg-ico"></i>
+      <h4>Trademark Registration</h4>
+      <p>Protect your brand name, logo and tagline legally. Trademark registration gives you exclusive rights and legal protection against copying and infringement across India.</p>
+      <div class="rg-fee">
+        <span class="rg-eshvik">ESHVIK: ₹0</span>
+        <span class="rg-govt">Govt: ₹4,500–₹9,000</span>
+      </div>
+    </div>
+
+    <div class="rg">
+      <i class="fas fa-store rg-ico"></i>
+      <h4>Shop & Establishment Act</h4>
+      <p>Mandatory licence for running a shop, office or commercial establishment. State-specific compliance — we handle all states covered in the ESHVIK network.</p>
+      <div class="rg-fee">
+        <span class="rg-eshvik">ESHVIK: ₹0</span>
+        <span class="rg-govt">Govt: State charges</span>
+      </div>
+    </div>
+
+    <div class="rg">
+      <i class="fas fa-leaf rg-ico"></i>
+      <h4>FSSAI Food Licence</h4>
+      <p>Food Safety and Standards Authority of India licence for food businesses, restaurants, cloud kitchens, food manufacturers and importers. Mandatory to operate legally.</p>
+      <div class="rg-fee">
+        <span class="rg-eshvik">ESHVIK: ₹0</span>
+        <span class="rg-govt">Govt: ₹100–₹7,500</span>
+      </div>
+    </div>
+
+    <div class="rg">
+      <i class="fas fa-file-import rg-ico"></i>
+      <h4>Import Export Code (IEC)</h4>
+      <p>Mandatory for importing or exporting goods from India. Required for international trade, customs clearance and foreign currency transactions. Opens global business doors.</p>
+      <div class="rg-fee">
+        <span class="rg-eshvik">ESHVIK: ₹0</span>
+        <span class="rg-govt">Govt: ₹500</span>
+      </div>
+    </div>
+
+    <div class="rg">
+      <i class="fas fa-university rg-ico"></i>
+      <h4>Section 8 / NGO Registration</h4>
+      <p>Non-profit and charitable organisation registration. 12A and 80G certificates for tax exemption. Complete compliance and annual filing support included.</p>
+      <div class="rg-fee">
+        <span class="rg-eshvik">ESHVIK: ₹0</span>
+        <span class="rg-govt">Govt: Actual charges</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CORE SERVICES -->
+<section class="sec" id="services" style="background:var(--bk2);border-top:1px solid var(--line);">
+  <div class="sh rv">
+    <div class="stag">What We Do</div>
+    <h2 class="sh2">Business <em>Services</em></h2>
+  </div>
+  <div class="svc-grid rv">
+
+    <div class="svc">
+      <i class="fas fa-chart-line svc-ico"></i>
+      <h3>Business & Sales Development</h3>
+      <p>End-to-end sales strategy, lead generation systems, conversion funnels and revenue growth frameworks. We build and scale your sales engine — consistently, measurably.</p>
+      <div class="svc-tags"><span class="stag2">Lead Gen</span><span class="stag2">Sales Strategy</span><span class="stag2">Revenue Growth</span></div>
+    </div>
+
+    <div class="svc">
+      <i class="fas fa-bullhorn svc-ico"></i>
+      <h3>Marketing & Management</h3>
+      <p>Complete marketing management — brand strategy, content creation, paid ads (Meta, Google), influencer campaigns and marketing analytics. Your brand, amplified.</p>
+      <div class="svc-tags"><span class="stag2">Meta Ads</span><span class="stag2">Google Ads</span><span class="stag2">Brand Strategy</span></div>
+    </div>
+
+    <div class="svc">
+      <i class="fas fa-globe svc-ico"></i>
+      <h3>Digital Ecosystem Profile</h3>
+      <p>Build your complete digital presence — website, Google Business profile, social media setup, e-commerce store, app and SEO. One cohesive digital identity across all platforms.</p>
+      <div class="svc-tags"><span class="stag2">Website</span><span class="stag2">Google Biz</span><span class="stag2">Social Media</span></div>
+    </div>
+
+    <div class="svc">
+      <i class="fas fa-search svc-ico"></i>
+      <h3>Google SEO + Mapping</h3>
+      <p>Rank on Google Search and Google Maps. Local SEO, national SEO and Google Business optimisation. Be found when your customers search — dominate your category.</p>
+      <div class="svc-tags"><span class="stag2">Local SEO</span><span class="stag2">Google Maps</span><span class="stag2">Rankings</span></div>
+    </div>
+
+    <div class="svc">
+      <i class="fas fa-database svc-ico"></i>
+      <h3>Client Database Management</h3>
+      <p>Build, organise and leverage your customer database. CRM setup, lead tracking, follow-up automation, customer segmentation and retention systems that keep customers coming back.</p>
+      <div class="svc-tags"><span class="stag2">CRM</span><span class="stag2">Automation</span><span class="stag2">Retention</span></div>
+    </div>
+
+    <div class="svc">
+      <i class="fas fa-users-cog svc-ico"></i>
+      <h3>Business Management Staff</h3>
+      <p>Hire pre-verified business management staff through ESHVIK — accountants, marketing managers, operations staff, customer support and admin personnel. Staff salary is separate.</p>
+      <div class="svc-tags"><span class="stag2">Verified Staff</span><span class="stag2">All Roles</span><span class="stag2">Fast Hire</span></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MONTHLY PLANS -->
+<section class="sec" id="plans">
+  <div class="sh rv">
+    <div class="stag">Monthly Services</div>
+    <h2 class="sh2">Business <em>Monthly Plans</em></h2>
+    <p style="font-size:0.8rem;color:var(--wh4);margin-top:12px;font-weight:300;max-width:560px;">All plans require active ESHVIK Membership. Business management staff salary is charged separately as per market rates.</p>
+  </div>
+  <div class="plans-grid rv">
+
+    <div class="plan">
+      <span class="plan-badge">Starter</span>
+      <div class="plan-name">Digital Growth</div>
+      <div class="plan-tag">Digital presence + basic marketing</div>
+      <div class="plan-price">
+        <span class="lbl">Monthly Retainer</span>
+        <span class="amt">Enquiry</span>
+        <span class="mo">After membership activation</span>
+      </div>
+      <div class="plan-div"></div>
+      <ul class="plan-feats">
+        <li class="hl"><i class="fas fa-check"></i> Google SEO + Mapping</li>
+        <li class="hl"><i class="fas fa-check"></i> Digital Marketing (FB + Insta)</li>
+        <li><i class="fas fa-check"></i> Website maintenance</li>
+        <li><i class="fas fa-check"></i> Monthly performance report</li>
+        <li><i class="fas fa-check"></i> WhatsApp business support</li>
+        <li><i class="fas fa-check"></i> Govt registration assistance</li>
+      </ul>
+      <a href="https://wa.me/919116356157?text=Hi%20ESHVIK%20Business%2C%20I%20want%20the%20Digital%20Growth%20monthly%20plan" target="_blank" class="plan-btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+    </div>
+
+    <div class="plan hi">
+      <span class="plan-badge">⭐ Most Popular</span>
+      <div class="plan-name">Business Builder</div>
+      <div class="plan-tag">Full business management + marketing</div>
+      <div class="plan-price">
+        <span class="lbl" style="color:#555;">Monthly Retainer</span>
+        <span class="amt">Enquiry</span>
+        <span class="mo" style="color:#777;">After membership activation</span>
+      </div>
+      <div class="plan-div"></div>
+      <ul class="plan-feats">
+        <li class="hl"><i class="fas fa-check"></i> Business Management Staff</li>
+        <li class="hl"><i class="fas fa-check"></i> Full Digital Marketing Suite</li>
+        <li class="hl"><i class="fas fa-check"></i> Google SEO + Maps Domination</li>
+        <li class="hl"><i class="fas fa-check"></i> Client Database Management</li>
+        <li><i class="fas fa-check"></i> Sales development system</li>
+        <li><i class="fas fa-check"></i> Brand strategy + content</li>
+        <li><i class="fas fa-check"></i> Weekly strategy calls</li>
+        <li><i class="fas fa-check"></i> All govt registrations</li>
+      </ul>
+      <a href="https://wa.me/919116356157?text=Hi%20ESHVIK%20Business%2C%20I%20want%20the%20Business%20Builder%20monthly%20plan" target="_blank" class="plan-btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+    </div>
+
+    <div class="plan">
+      <span class="plan-badge">National</span>
+      <div class="plan-name">National Growth</div>
+      <div class="plan-tag">Franchise + multi-city expansion</div>
+      <div class="plan-price">
+        <span class="lbl">Monthly Retainer</span>
+        <span class="amt">Enquiry</span>
+        <span class="mo">VIP membership required</span>
+      </div>
+      <div class="plan-div"></div>
+      <ul class="plan-feats">
+        <li class="hl"><i class="fas fa-check"></i> Franchise Setup Across India</li>
+        <li class="hl"><i class="fas fa-check"></i> Multi-city brand expansion</li>
+        <li class="hl"><i class="fas fa-check"></i> National marketing campaigns</li>
+        <li class="hl"><i class="fas fa-check"></i> Wholesale network access</li>
+        <li><i class="fas fa-check"></i> Legal + compliance management</li>
+        <li><i class="fas fa-check"></i> Property listing access</li>
+        <li><i class="fas fa-check"></i> Dedicated account manager</li>
+        <li><i class="fas fa-check"></i> All Builder plan features</li>
+      </ul>
+      <a href="https://wa.me/919116356157?text=Hi%20ESHVIK%20Business%2C%20I%20want%20the%20National%20Growth%20plan" target="_blank" class="plan-btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+    </div>
+
+    <div class="plan">
+      <span class="plan-badge">Global</span>
+      <div class="plan-name">Global Access</div>
+      <div class="plan-tag">7+ international locations</div>
+      <div class="plan-price">
+        <span class="lbl">Monthly Retainer</span>
+        <span class="amt">Enquiry</span>
+        <span class="mo">Supreme VIP only</span>
+      </div>
+      <div class="plan-div"></div>
+      <ul class="plan-feats">
+        <li class="hl"><i class="fas fa-check"></i> 7+ Global Location Access</li>
+        <li class="hl"><i class="fas fa-check"></i> International franchise setup</li>
+        <li class="hl"><i class="fas fa-check"></i> Import/Export facilitation</li>
+        <li class="hl"><i class="fas fa-check"></i> Global partner network</li>
+        <li><i class="fas fa-check"></i> Multi-currency business setup</li>
+        <li><i class="fas fa-check"></i> Cross-border marketing</li>
+        <li><i class="fas fa-check"></i> International legal support</li>
+        <li><i class="fas fa-check"></i> All National plan features</li>
+      </ul>
+      <a href="https://wa.me/919116356157?text=Hi%20ESHVIK%20Business%2C%20I%20want%20the%20Global%20Access%20plan" target="_blank" class="plan-btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- NATIONAL + GLOBAL -->
+<div class="global-section" id="global">
+  <div class="rv">
+    <div class="gs-tag">Expand Everywhere</div>
+    <h2 class="gs-h2">National Franchise +<br><em>7+ Global Locations</em></h2>
+  </div>
+
+  <!-- India Franchise Cities -->
+  <div style="margin-bottom:16px;" class="rv">
+    <p style="font-size:0.58rem;letter-spacing:3px;text-transform:uppercase;color:#888;margin-bottom:20px;">Franchise Setup Across India — Major Cities</p>
+  </div>
+  <div class="india-grid rv">
+    <div class="india-item"><div class="ii-ico">🏙️</div><div class="ii-name">Delhi NCR</div><div class="ii-type">North India Hub</div></div>
+    <div class="india-item"><div class="ii-ico">🌆</div><div class="ii-name">Mumbai</div><div class="ii-type">Financial Capital</div></div>
+    <div class="india-item"><div class="ii-ico">🏢</div><div class="ii-name">Bengaluru</div><div class="ii-type">Tech Capital</div></div>
+    <div class="india-item"><div class="ii-ico">🌃</div><div class="ii-name">Hyderabad</div><div class="ii-type">Pharma & Tech</div></div>
+    <div class="india-item"><div class="ii-ico">🏛️</div><div class="ii-name">Chennai</div><div class="ii-type">South India Hub</div></div>
+    <div class="india-item"><div class="ii-ico">🌉</div><div class="ii-name">Kolkata</div><div class="ii-type">East India Hub</div></div>
+    <div class="india-item"><div class="ii-ico">🏙️</div><div class="ii-name">Pune</div><div class="ii-type">Education & IT</div></div>
+    <div class="india-item"><div class="ii-ico">🌆</div><div class="ii-name">Ahmedabad</div><div class="ii-type">Business Hub</div></div>
+    <div class="india-item"><div class="ii-ico">🏢</div><div class="ii-name">Jaipur</div><div class="ii-type">Rajasthan Hub</div></div>
+    <div class="india-item"><div class="ii-ico">🌃</div><div class="ii-name">Chandigarh</div><div class="ii-type">Punjab Hub</div></div>
+    <div class="india-item"><div class="ii-ico">🏛️</div><div class="ii-name">Lucknow</div><div class="ii-type">UP Capital</div></div>
+    <div class="india-item"><div class="ii-ico">🌉</div><div class="ii-name">Surat</div><div class="ii-type">Diamond & Textile</div></div>
+  </div>
+
+  <!-- Global Locations -->
+  <div style="margin:40px 0 16px;" class="rv">
+    <p style="font-size:0.58rem;letter-spacing:3px;text-transform:uppercase;color:#888;margin-bottom:20px;">7+ Global Business Locations — ESHVIK Access</p>
+  </div>
+  <div class="global-grid rv">
+    <div class="gl-item"><div class="gl-flag">🇦🇪</div><div class="gl-name">Dubai, UAE</div><div class="gl-desc">Middle East Hub</div><span class="gl-badge">Trade Zone</span></div>
+    <div class="gl-item"><div class="gl-flag">🇸🇬</div><div class="gl-name">Singapore</div><div class="gl-desc">Asia Finance Hub</div><span class="gl-badge">SE Asia Gateway</span></div>
+    <div class="gl-item"><div class="gl-flag">🇬🇧</div><div class="gl-name">London, UK</div><div class="gl-desc">Europe Gateway</div><span class="gl-badge">Diaspora Hub</span></div>
+    <div class="gl-item"><div class="gl-flag">🇨🇦</div><div class="gl-name">Toronto, Canada</div><div class="gl-desc">North America</div><span class="gl-badge">NRI Market</span></div>
+    <div class="gl-item"><div class="gl-flag">🇺🇸</div><div class="gl-name">USA</div><div class="gl-desc">Largest Economy</div><span class="gl-badge">Tech & Trade</span></div>
+    <div class="gl-item"><div class="gl-flag">🇦🇺</div><div class="gl-name">Australia</div><div class="gl-desc">Pacific Hub</div><span class="gl-badge">Growing Market</span></div>
+    <div class="gl-item"><div class="gl-flag">🇯🇵</div><div class="gl-name">Japan</div><div class="gl-desc">Tech Partnership</div><span class="gl-badge">Innovation Hub</span></div>
+    <div class="gl-item"><div class="gl-flag">🇳🇱</div><div class="gl-name">Netherlands</div><div class="gl-desc">EU Entry Point</div><span class="gl-badge">EU Gateway</span></div>
+  </div>
+</div>
+
+<!-- HOW ACCESS WORKS -->
+<section class="sec" id="access">
+  <div class="sh rv">
+    <div class="stag">Membership Level Access</div>
+    <h2 class="sh2">Access Granted <em>by Tier</em></h2>
+    <p style="font-size:0.82rem;color:var(--wh4);margin-top:12px;font-weight:300;max-width:600px;">ESHVIK Business details are not publicly available. Full information is provided after membership activation — the business list and opportunities visible to you depend on your membership level.</p>
+  </div>
+  <div class="tier-grid rv">
+    <div class="tier">
+      <span class="tier-n">01</span>
+      <span class="tier-badge">Silver — ₹11,000/mo</span>
+      <h4>Starter Access</h4>
+      <p>Entry-level business support. Govt registrations and basic digital marketing assistance.</p>
+      <ul class="tier-feats">
+        <li><i class="fas fa-check"></i> All govt registrations (₹0 ESHVIK fees)</li>
+        <li><i class="fas fa-check"></i> Basic business directory access</li>
+        <li><i class="fas fa-check"></i> Digital profile setup</li>
+        <li><i class="fas fa-check"></i> WhatsApp business support</li>
+      </ul>
+    </div>
+    <div class="tier">
+      <span class="tier-n">02</span>
+      <span class="tier-badge">Gold — ₹16,000/mo</span>
+      <h4>Growth Access</h4>
+      <p>Digital marketing, SEO and sales development. Start building your customer base.</p>
+      <ul class="tier-feats">
+        <li><i class="fas fa-check"></i> All Silver access</li>
+        <li><i class="fas fa-check"></i> Digital Marketing (FB + Insta)</li>
+        <li><i class="fas fa-check"></i> Google SEO + Mapping</li>
+        <li><i class="fas fa-check"></i> Client database setup</li>
+      </ul>
+    </div>
+    <div class="tier">
+      <span class="tier-n">03</span>
+      <span class="tier-badge">Platinum — ₹21,000/mo</span>
+      <h4>Business Access</h4>
+      <p>Full business management with staff, marketing and growth systems.</p>
+      <ul class="tier-feats">
+        <li><i class="fas fa-check"></i> All Gold access</li>
+        <li><i class="fas fa-check"></i> Business management staff</li>
+        <li><i class="fas fa-check"></i> Sales development</li>
+        <li><i class="fas fa-check"></i> Wholesale list access</li>
+      </ul>
+    </div>
+    <div class="tier">
+      <span class="tier-n">04</span>
+      <span class="tier-badge">VIP — ₹1,00,000/mo</span>
+      <h4>National Access</h4>
+      <p>Franchise setup across India. Property listing. National marketing. Full expansion support.</p>
+      <ul class="tier-feats">
+        <li><i class="fas fa-check"></i> All Platinum access</li>
+        <li><i class="fas fa-check"></i> National franchise setup</li>
+        <li><i class="fas fa-check"></i> All India property list</li>
+        <li><i class="fas fa-check"></i> All India wholesalers list</li>
+      </ul>
+    </div>
+    <div class="tier">
+      <span class="tier-n">05</span>
+      <span class="tier-badge">Supreme — ₹2,00,000/mo</span>
+      <h4>Global Access</h4>
+      <p>Everything in VIP plus 7+ global locations, international franchise and cross-border trade.</p>
+      <ul class="tier-feats">
+        <li><i class="fas fa-check"></i> All VIP access</li>
+        <li><i class="fas fa-check"></i> 7+ Global locations</li>
+        <li><i class="fas fa-check"></i> International franchise</li>
+        <li><i class="fas fa-check"></i> Import/Export facilitation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec" style="background:var(--bk2);border-top:1px solid var(--line);">
+  <div class="sh rv">
+    <div class="stag">How It Works</div>
+    <h2 class="sh2">Getting <em>Started</em></h2>
+  </div>
+  <div class="process rv">
+    <div class="pstep"><span class="ps-n">01</span><div class="ps-content"><h4>Activate ESHVIK Membership</h4><p>Choose your membership tier based on your goals. Payment activates your access within 24 hours. Higher tiers unlock more business details and opportunities.</p><span class="ps-tag">₹11,000–₹2,00,000/month</span></div></div>
+    <div class="pstep"><span class="ps-n">02</span><div class="ps-content"><h4>Receive Business Details</h4><p>After activation, you receive your personalised business opportunity list, wholesale directory, property listings and service access — private, confidential, curated for your tier.</p><span class="ps-tag">Within 24 Hours</span></div></div>
+    <div class="pstep"><span class="ps-n">03</span><div class="ps-content"><h4>Government Registration</h4><p>We process all required government registrations — GST, Udyam, Pvt Ltd, Trademark — with ESHVIK charging zero fees. You pay only official government charges.</p><span class="ps-tag">ESHVIK Fees: ₹0</span></div></div>
+    <div class="pstep"><span class="ps-n">04</span><div class="ps-content"><h4>Digital Ecosystem Setup</h4><p>Website, Google Business, social media, SEO and digital marketing all set up by ESHVIK's team. Your brand goes live across all digital platforms simultaneously.</p><span class="ps-tag">7–14 Days</span></div></div>
+    <div class="pstep"><span class="ps-n">05</span><div class="ps-content"><h4>Business Management Begins</h4><p>Monthly services activate — marketing, staff, client database management, SEO and sales development. Your business operates and grows with ESHVIK's team behind it.</p><span class="ps-tag">Monthly Ongoing</span></div></div>
+    <div class="pstep"><span class="ps-n">06</span><div class="ps-content"><h4>National & Global Expansion</h4><p>VIP and Supreme members expand through ESHVIK's franchise network across India and 7+ global locations. Your brand, taken to the world.</p><span class="ps-tag">VIP & Supreme Members</span></div></div>
+  </div>
+</section>
+
+<!-- MEMBERSHIP GATE -->
+<div class="gate-section" id="membership-gate">
+  <div class="gate-inner rv">
+    <h2>🔐 Full Details After<br><em>Membership Activation</em></h2>
+    <p>Business opportunities, wholesale lists, property listings, franchise details and partnership terms are confidential. They are revealed exclusively to verified ESHVIK Members — according to your membership level. Activate membership to unlock your business ecosystem.</p>
+
+    <div class="gate-levels">
+      <div class="gl">
+        <div class="gl-name">Silver</div>
+        <div class="gl-price">₹11,000/mo</div>
+        <div class="gl-access">Registration + Basic Digital</div>
+      </div>
+      <div class="gl">
+        <div class="gl-name">Gold</div>
+        <div class="gl-price">₹16,000/mo</div>
+        <div class="gl-access">Marketing + SEO + Database</div>
+      </div>
+      <div class="gl">
+        <div class="gl-name">Platinum</div>
+        <div class="gl-price">₹21,000/mo</div>
+        <div class="gl-access">Staff + Sales + Wholesale</div>
+      </div>
+      <div class="gl">
+        <div class="gl-name">VIP</div>
+        <div class="gl-price">₹1,00,000/mo</div>
+        <div class="gl-access">Franchise + Property + National</div>
+      </div>
+      <div class="gl top">
+        <div class="gl-name">Supreme</div>
+        <div class="gl-price">₹2,00,000/mo</div>
+        <div class="gl-access">Global Access — 7+ Countries</div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;">
+      <a href="/membership.html" class="btn-w"><i class="fas fa-crown"></i> Activate Membership Now</a>
+      <a href="https://wa.me/919116356157?text=Hi%20ESHVIK%20Business%2C%20I%20want%20to%20activate%20my%20business%20membership" target="_blank" class="btn-b"><i class="fab fa-whatsapp"></i> Chat with Team</a>
+    </div>
+  </div>
+</div>
+
+<!-- CTA -->
+<section class="cta-sec rv" style="border-top:1px solid var(--line);">
+  <h2>Build Your<br><em>Empire</em></h2>
+  <p>Registration. Marketing. Staff. Franchise. Global. All in one ecosystem.</p>
+  <div class="cta-btns">
+    <a href="/membership.html" class="btn-w"><i class="fas fa-crown"></i> Get Membership</a>
+    <a href="https://wa.me/919116356157?text=Hi%20ESHVIK%20Business%2C%20I%20want%20to%20build%20my%20business" target="_blank" class="btn-b"><i class="fab fa-whatsapp"></i> WhatsApp Now</a>
+    <a href="tel:+917696761617" class="btn-b"><i class="fas fa-phone-alt"></i> Call 76967 61617</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="ft">
+    <div class="fb">
+      <span class="logo">ESHVIK</span>
+      <span class="lsub">Business Hub — business.eshvik.in</span>
+      <p>Government registration (ESHVIK ₹0), business development, digital marketing, franchise across India & 7+ global locations. Members only access.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px;">
+        <a href="https://eshvik.in" target="_blank" style="font-size:0.52rem;letter-spacing:1.5px;padding:5px 10px;border:1px solid var(--line);color:var(--wh5);">eshvik.in</a>
+        <a href="https://web.eshvik.in" target="_blank" style="font-size:0.52rem;letter-spacing:1.5px;padding:5px 10px;border:1px solid var(--line);color:var(--wh5);">web.eshvik.in</a>
+        <a href="https://ai.eshvik.in" target="_blank" style="font-size:0.52rem;letter-spacing:1.5px;padding:5px 10px;border:1px solid var(--line);color:var(--wh5);">ai.eshvik.in</a>
+        <a href="https://manpower.eshvik.in" target="_blank" style="font-size:0.52rem;letter-spacing:1.5px;padding:5px 10px;border:1px solid var(--line);color:var(--wh5);">manpower.eshvik.in</a>
+      </div>
+      <span class="pwd"><i class="fas fa-bolt"></i> Powered by ESHVIK</span>
+    </div>
+    <div class="fcol">
+      <h5>Contact</h5>
+      <ul class="fl">
+        <li><a href="mailto:mr.eshvik@gmail.com"><i class="fas fa-envelope"></i> mr.eshvik@gmail.com</a></li>
+        <li><a href="tel:+917696761617"><i class="fas fa-phone-alt"></i> 76967 61617</a></li>
+        <li><a href="https://wa.me/919116356157" target="_blank"><i class="fab fa-whatsapp"></i> 91163 56157</a></li>
+        <li><a href="https://eshvik.in" target="_blank"><i class="fas fa-globe"></i> eshvik.in</a></li>
+        <li><i class="far fa-clock"></i> 24/7 Available</li>
+      </ul>
+    </div>
+    <div class="fcol">
+      <h5>Follow Us</h5>
+      <ul class="fl">
+        <li><a href="https://whatsapp.com/channel/0029VbCWlyv0LKZGlvztJK0p" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Channel</a></li>
+        <li><a href="https://www.instagram.com/eshvik.in" target="_blank"><i class="fab fa-instagram"></i> @eshvik.in</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61574304578370" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+        <li><a href="https://x.com/ESHVIK_IN" target="_blank"><i class="fab fa-x-twitter"></i> @ESHVIK_IN</a></li>
+        <li><a href="https://www.linkedin.com/in/eshvik-m-7934753bb" target="_blank"><i class="fab fa-linkedin-in"></i> LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fb2">
+    <div class="fb2l">© 2026 <a href="https://eshvik.in">ESHVIK Digital Ecosystem</a> — business.eshvik.in</div>
+    <div class="fb2r">
+      <a href="tel:+917696761617"><i class="fas fa-phone"></i> 76967 61617</a>
+      <a href="mailto:mr.eshvik@gmail.com"><i class="fas fa-envelope"></i> mr.eshvik@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/919116356157?text=Hi%20ESHVIK%20Business%2C%20I%20want%20to%20know%20more" target="_blank" class="fwa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"ESHVIK Business Hub","url":"https://business.eshvik.in","description":"Government registration, business development, franchise setup across India & 7+ global locations. ESHVIK Membership required.","telephone":"+91-76967-61617"}
+</script>
+
+<script>
+window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('scrolled',window.scrollY>50);});
+const obs=new IntersectionObserver((e)=>{e.forEach((el,i)=>{if(el.isIntersecting)setTimeout(()=>el.target.classList.add('in'),i*80);});},{threshold:0.07});
+document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+(function(){
+  const c=document.createElement('canvas');c.style.cssText='position:fixed;inset:0;z-index:1;pointer-events:none;';
+  document.body.appendChild(c);const x=c.getContext('2d');let W,H,pts=[];
+  function init(){W=c.width=window.innerWidth;H=c.height=window.innerHeight;pts=[];const n=W<768?18:45;for(let i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*0.7+0.2,vx:(Math.random()-.5)*0.1,vy:(Math.random()-.5)*0.1,o:Math.random()*0.18+0.04});}
+  function draw(){x.clearRect(0,0,W,H);pts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0)p.x=W;if(p.x>W)p.x=0;if(p.y<0)p.y=H;if(p.y>H)p.y=0;x.beginPath();x.arc(p.x,p.y,p.r,0,Math.PI*2);x.fillStyle=`rgba(255,255,255,${p.o})`;x.fill();});requestAnimationFrame(draw);}
+  window.addEventListener('resize',init);init();draw();
+})();
+</script>
+</body>
+</html>
